@@ -1,0 +1,12 @@
+kafka-python==2.0.2
+requests==2.31.0
+python-dotenv==1.0.0
+fastapi==0.111.0
+uvicorn==0.29.0
+pandas==2.2.2
+scikit-learn==1.4.2
+xgboost==2.0.3
+streamlit==1.35.0
+joblib==1.4.2
+plotly==5.22.0
+numpy==1.26.4
